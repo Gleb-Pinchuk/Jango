@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .sidebar {
+            height: 100vh;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 250px;
+            background-color: #212529;
+            color: white;
+            padding-top: 20px;
+        }
+        .sidebar a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            display: block;
+        }
+        .sidebar a:hover,
+        .sidebar a.active {
+            background-color: #0d6efd;
+            color: white;
+        }
+        .content {
+            margin-left: 250px;
+            padding: 20px;
+        }
+        .user-menu {
+            position: absolute;
+            bottom: 20px;
+            width: 100%;
+            padding: 10px 15px;
+            background-color: #343a40;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <div class="px-3 py-2">
+            <h5>Меню</h5>
+        </div>
+        <hr>
+        <a href="index.html" class="active">
+            <span>🏠</span> Главная
+        </a>
+        <a href="catalog.html">
+            <span>📋</span> Категории
+        </a>
+        <a href="#">
+            <span>🛒</span> Заказы
+        </a>
+        <a href="contacts.html">
+            <span>👤</span> Контакты
+        </a>
+        <div class="user-menu">
+            <div class="mt-2">
+                <span>👤 Пользователь</span>
+            </div>
+        </div>
+    </div>
+    <div class="content">
+        <h1 class="text-center mb-4">Главная</h1>
+        <p class="text-center mb-5">Вы находитесь на сайте, предназначенном для продажи товаров.</p>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Товар 1</h5>
+                        <h3 class="card-text">$100</h3>
+                        <p class="card-text small">10 users included, 2 GB of storage, Email support, Help center access</p>
+                        <button class="btn btn-outline-primary w-100">Купить</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Товар 1</h5>
+                        <h3 class="card-text">$100</h3>
+                        <p class="card-text small">10 users included, 2 GB of storage, Email support, Help center access</p>
+                        <button class="btn btn-outline-primary w-100">Купить</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Товар 1</h5>
+                        <h3 class="card-text">$100</h3>
+                        <p class="card-text small">10 users included, 2 GB of storage, Email support, Help center access</p>
+                        <button class="btn btn-outline-primary w-100">Купить</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
