@@ -21,6 +21,7 @@ class RequestHandler(BaseHTTPRequestHandler):
             self.end_headers()
             self.wfile.write(b'<h1>404: File not found</h1>')
 
+
 if __name__ == '__main__':
     server = HTTPServer(('localhost', 8080), RequestHandler)
     print("Сервер запущен на http://localhost:8080")
